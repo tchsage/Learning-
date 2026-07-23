@@ -1,0 +1,2 @@
+# Learning-
+What ive learned 
